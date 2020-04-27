@@ -12,6 +12,7 @@ Each page is a task that we will complete together, where we develop a particula
 For all the tasks we do, the following resources are going to at least be a good place to start for help:
 
 Hadley Wickham's ['R For Data Science'](https://r4ds.had.co.nz/)
+
 Danielle Navarro's ['Learning Statistics with R'](https://learningstatisticswithr.com/)
 
 Please let me know if I should be adding any extra resources here.
